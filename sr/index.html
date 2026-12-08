@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IskraJoDesign™ | Креирам веб-сајтове који граде поверење у вашем бизнису.</title>
+<meta name="description" content="Уз индивидуалан приступ за ваш озбиљан и препознатљив онлајн наступ.">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="../img/apple-touch-icon.png">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<link rel="preload" href="../fonts/Prata-400-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:"Prata";font-weight:400;font-display:swap;src:url(../fonts/Prata-400-cyrillic.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Prata";font-weight:400;font-display:swap;src:url(../fonts/Prata-400-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Fira Sans";font-weight:300;font-display:swap;src:url(../fonts/FiraSans-300-cyrillic.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Fira Sans";font-weight:300;font-display:swap;src:url(../fonts/FiraSans-300-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Fira Sans";font-weight:400;font-display:swap;src:url(../fonts/FiraSans-400-cyrillic.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Fira Sans";font-weight:400;font-display:swap;src:url(../fonts/FiraSans-400-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Fira Sans";font-weight:500;font-display:swap;src:url(../fonts/FiraSans-500-cyrillic.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Fira Sans";font-weight:500;font-display:swap;src:url(../fonts/FiraSans-500-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{--bg:#0a0a0a;--alt:#111111;--ink:#ecebe8;--dim:#a9a7a2;--mute:#8d8b86;--line:#2a2a2a;--red:#b72a31;--redtx:#e0464e;--h1:64px;--h2:56px;--h2b:44px;--h3:32px;--pad:40px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:88px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 18px/1.6 "Fira Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:"Prata",Georgia,serif;font-weight:400;margin:0}
+p{margin:0}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#000;padding:12px 16px;z-index:100}
+.skip:focus{left:8px}
+:focus-visible{outline:2px solid #e5838a;outline-offset:3px}
+.in{max-width:1240px;margin:0 auto;padding-inline:var(--pad)}
+/* header */
+.top{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{max-width:1240px;margin:0 auto;padding:0 var(--pad);height:72px;display:flex;align-items:center;gap:32px}
+.logo{font:400 24px/1 "Prata",serif;text-decoration:none;color:var(--ink);white-space:nowrap}
+.logo b{font-weight:400;color:var(--redtx)}
+.logo sup{font:400 12px/1 "Fira Sans",sans-serif;vertical-align:super;margin-left:1px}
+.menu{margin-left:auto;display:flex;align-items:center;gap:32px}
+.menu nav{display:flex;gap:28px}
+.menu nav a,.lang a{text-decoration:none;font:400 16px/1 "Fira Sans",sans-serif;padding:10px 0}
+.lang{display:flex;gap:4px}
+.lang a{padding:10px 8px;color:var(--dim)}
+.lang a[aria-current=true]{color:var(--ink);border-bottom:1px solid var(--ink)}
+.burger{display:none;margin-left:auto;width:48px;height:48px;background:none;border:1px solid #3a3a3a;cursor:pointer;position:relative}
+.burger span{position:absolute;left:12px;right:12px;height:1px;background:var(--ink)}
+.burger span:first-child{top:19px}.burger span:last-child{top:28px}
+.top.open .burger span:first-child{top:23px;transform:rotate(45deg)}.top.open .burger span:last-child{top:23px;transform:rotate(-45deg)}
+.cta,.ghost{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;font:500 16px/1.2 "Fira Sans",sans-serif;text-decoration:none;cursor:pointer;border:1px solid transparent}
+.cta{background:var(--red);color:#fff}
+.ghost{border-color:#6d6b67;color:var(--ink);background:none}
+.menu .cta{min-height:44px;padding:0 20px}
+/* hero */
+.stage{position:relative;height:clamp(640px,calc(100vh - 72px),880px);overflow:hidden;background:var(--bg)}
+.stage .ph{position:absolute;right:0;top:0;width:62%;height:100%;object-fit:cover;object-position:50% 18%;filter:grayscale(1) contrast(1.15) brightness(.8);-webkit-mask-image:linear-gradient(to right,transparent 0,#000 30%),linear-gradient(to top,transparent 0,#000 24%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0,#000 30%),linear-gradient(to top,transparent 0,#000 24%);mask-composite:intersect}
+.stg{position:absolute;left:0;right:0;top:96px;z-index:3;padding-inline:var(--pad);max-width:1240px;margin:0 auto}
+.kick{color:var(--dim);font-size:20px;margin-bottom:24px}
+.hl{font-size:var(--h1);line-height:1.08;letter-spacing:-.01em;color:#f1efe9;max-width:900px}
+.hl .ln{display:block;white-space:nowrap}
+.hl .wd{display:inline-block;white-space:nowrap}
+.hl .l{display:inline-block;will-change:transform}
+.bottom{position:absolute;left:0;right:0;bottom:0;z-index:3;max-width:1240px;margin:0 auto;padding:0 var(--pad) 48px;display:grid;grid-template-columns:minmax(0,1fr);gap:40px;align-items:end}
+.intro p{max-width:46ch;color:#c4c2bc;font-size:20px;line-height:1.5;margin-bottom:24px}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+.slots{margin-top:20px;color:var(--dim);font-size:16px}
+/* sections */
+.sec{padding-block:120px;border-top:1px solid var(--line)}
+.alt{background:var(--alt)}
+.light{background:var(--ink);color:#161616;border-top:0}
+.eye{color:var(--mute);font-size:16px;margin-bottom:16px}
+.light .eye{color:#5d5a56}
+h2{font-size:var(--h2);line-height:1.08;letter-spacing:-.01em;margin-bottom:56px;max-width:22ch;text-wrap:balance}
+.nw{white-space:nowrap}
+.two{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:64px;align-items:start}
+.two h2{margin-bottom:24px;font-size:var(--h2b);max-width:none}
+.meta{color:var(--mute);font-size:16px;margin-bottom:8px}
+/* projects */
+.feat{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px;align-items:end;margin-top:72px}
+.feat .shot img{width:100%;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--line)}
+.ft h3{font-size:var(--h3);line-height:1.15;margin-bottom:20px}
+.row{border-top:1px solid var(--line);padding:14px 0}
+.row b{display:block;font-weight:500;font-size:16px}
+.row p{color:#c4c2bc;font-size:18px}
+.out{margin:8px 0 0;font-weight:500}
+.more{display:inline-block;margin-top:20px;color:var(--redtx);text-underline-offset:4px;font-weight:500;font-size:16px}
+.sub{font-size:var(--h3);margin:120px 0 24px}
+.idx{display:grid;grid-template-columns:200px minmax(0,1.1fr) minmax(0,2fr) auto;gap:24px;align-items:center;border-top:1px solid var(--line);padding:20px 0}
+.idx img{width:200px;aspect-ratio:16/10;object-fit:cover;border:1px solid var(--line)}
+.idx h3{font-size:24px;line-height:1.2}
+.idx .d{color:#c4c2bc;font-size:16px}
+.idx .more{margin:0}
+/* process */
+.steps{list-style:none;margin:0;padding:0;counter-reset:none}
+.steps li{font:400 var(--h3)/1.2 "Prata",serif;padding:28px 0;border-top:1px solid #2f2f2f}
+.steps li:last-child{border-bottom:1px solid #2f2f2f}
+/* why */
+.whys{border-bottom:1px solid var(--line)}
+.w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;border-top:1px solid var(--line);padding:28px 0}
+.w span{display:block;font-size:16px;color:var(--mute);margin-bottom:6px}
+.w .a p{color:var(--mute);font-size:18px}
+.w .b p{color:var(--ink);font-size:20px}
+/* services */
+.sv{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,4fr) minmax(0,5fr);gap:32px;border-top:1px solid #2f2f2f;padding:32px 0;align-items:start}
+.sv h3{font-size:28px;line-height:1.2}
+.sv p:last-child{color:#c4c2bc}
+.svs{border-bottom:1px solid #2f2f2f}
+.acts1{margin-top:40px}
+.offer{margin-top:96px;border:1px solid #3a3a3a;padding:40px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:center}
+.offer h3{font-size:var(--h3);line-height:1.2;margin-bottom:12px;max-width:26ch}
+.offer .big{font:400 96px/1 "Prata",serif}
+/* quotes */
+.q{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:48px;border-top:1px solid #bdbab3;padding:48px 0;margin:0}
+.q:last-child{border-bottom:1px solid #bdbab3}
+.q blockquote{margin:0;order:2}
+.q blockquote p{font:400 28px/1.4 "Prata",serif}
+.q figcaption{order:1}
+.q figcaption b{display:block;font-weight:500;font-size:20px}
+.q figcaption span{color:#5d5a56;font-size:16px}
+.light h2{margin-bottom:56px}
+/* about */
+.ab{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:64px;align-items:center}
+.ab img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.ab h2{font-size:var(--h2);max-width:none;margin-bottom:32px}
+.lead{font-size:20px;color:#c4c2bc;margin-bottom:32px;max-width:52ch}
+.bel{list-style:none;margin:8px 0 32px;padding:0}
+.bel li{border-top:1px solid var(--line);padding:14px 0;font:400 24px/1.3 "Prata",serif}
+.bel li:last-child{border-bottom:1px solid var(--line)}
+.lens{font:400 24px/1.4 "Prata",serif}
+/* faq */
+.faq{border-bottom:1px solid #2f2f2f}
+details{border-top:1px solid #2f2f2f}
+summary{list-style:none;cursor:pointer;padding:24px 56px 24px 0;font:400 24px/1.3 "Prata",serif;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:8px;top:22px;font:300 28px/1 "Fira Sans",sans-serif;color:var(--dim)}
+details[open] summary::after{content:"−"}
+details p{padding:0 56px 28px 0;color:#c4c2bc;max-width:60ch}
+details p a{color:var(--redtx)}
+/* contact */
+.cal{border:1px solid #3a3a3a;padding:28px;margin-top:40px}
+.cal h3{font-size:24px;line-height:1.3;margin-bottom:12px}
+.cal p{color:#c4c2bc;margin-bottom:20px;font-size:18px}
+form h3{font-size:24px;margin-bottom:24px}
+label{display:block;font-size:16px;color:var(--dim);margin-bottom:18px}
+input,select,textarea{display:block;width:100%;margin-top:6px;min-height:48px;padding:12px 14px;background:var(--alt);border:1px solid #3a3a3a;color:var(--ink);font:300 18px/1.4 "Fira Sans",sans-serif;border-radius:0}
+select{appearance:none;-webkit-appearance:none}
+textarea{resize:vertical}
+.fine{font-size:16px;color:var(--dim);margin:8px 0 24px}
+.fine a{color:var(--ink)}
+.ok{margin:0 0 16px;min-height:0;font-size:16px;color:var(--ink)}
+.ok a{color:var(--redtx)}
+/* footer */
+.foot{border-top:1px solid var(--line);padding-block:72px 32px}
+.foot .in{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:48px}
+.foot .fc p{color:var(--dim);margin-top:16px;max-width:34ch;font-size:16px}
+.foot a,.foot span{display:block;font-size:16px;margin-bottom:10px;text-decoration:none}
+.foot .logo{display:inline-block;font-size:32px}
+.foot .logo sup{font-size:12px}
+.foot .meta{margin-bottom:16px}
+.foot .copy{grid-column:1/3;border-top:1px solid var(--line);padding-top:24px;color:var(--mute);font-size:16px}
+.foot .legal{grid-column:3/4;border-top:1px solid var(--line);padding-top:24px;display:flex;gap:20px;justify-content:flex-end}
+.foot .legal a{display:inline;margin:0;text-decoration:underline;text-underline-offset:4px}
+/* legal pages */
+.legal{padding-block:96px 120px}
+.legal .in{max-width:800px}
+.legal .eye a{text-decoration:none}
+.legal h1{font-size:var(--h2);line-height:1.1;margin-bottom:48px}
+.legal h2{font-size:28px;line-height:1.2;margin:40px 0 12px;max-width:none}
+.legal p{margin-bottom:14px;color:#d4d2cd}
+.legal p a{color:var(--redtx)}
+@media(max-width:1100px){
+ :root{--h1:56px;--h2:44px;--h2b:36px;--h3:28px;--pad:32px}
+ .menu{gap:20px}.menu nav{gap:18px}
+ .feat,.ab{gap:32px}
+ .idx{grid-template-columns:160px minmax(0,1fr) auto}.idx img{width:160px}.idx .d{grid-column:2/-1;grid-row:2}
+}
+@media(max-width:860px){
+ :root{--h1:40px;--h2:36px;--h2b:36px;--h3:28px;--pad:20px}
+ .bar{gap:12px;position:relative}
+ .burger{display:block}
+ .menu{display:none;position:absolute;left:0;right:0;top:72px;background:var(--bg);border-bottom:1px solid var(--line);padding:16px var(--pad) 24px;flex-direction:column;align-items:stretch;gap:8px}
+ .top.open .menu{display:flex}
+ .menu nav{flex-direction:column;gap:0}
+ .menu nav a{padding:16px 0;border-bottom:1px solid var(--line);font-size:20px}
+ .lang{margin:8px 0}.lang a{padding:12px 12px 12px 0}
+ .menu .cta{min-height:48px}
+ .stage{height:auto;display:flex;flex-direction:column;padding-bottom:40px}
+ .stage .ph{position:relative;order:-1;width:100%;height:auto;aspect-ratio:4/5;max-height:72vh;-webkit-mask-image:linear-gradient(to top,transparent 0,#000 40%);mask-image:linear-gradient(to top,transparent 0,#000 40%)}
+ .stg,.bottom{position:relative;top:auto;bottom:auto;left:auto;right:auto;width:100%}
+ .stg{margin-top:-120px;padding-inline:var(--pad)}
+ .kick{font-size:16px;margin-bottom:12px}
+ .bottom{display:block;margin-top:24px;padding:0 var(--pad)}
+ .slots{margin-top:24px}
+ .intro p{font-size:18px}
+ .sec{padding-block:72px}
+ .two,.feat,.ab,.w,.q,.sv,.offer{grid-template-columns:minmax(0,1fr);gap:24px}
+ .two h2{margin-bottom:24px}
+ h2{margin-bottom:32px}
+ .feat{margin-top:48px}
+ .idx{grid-template-columns:120px minmax(0,1fr);gap:16px;align-items:start}.idx img{width:120px}
+ .idx .d,.idx .more{grid-column:1/-1;grid-row:auto}
+ .sub{margin-top:72px}
+ .offer{padding:28px}.offer .big{font-size:72px}
+ .q{padding:32px 0;gap:12px}.q blockquote{order:1}.q figcaption{order:2}.q blockquote p{font-size:24px}
+ .foot .in{grid-template-columns:minmax(0,1fr);gap:32px}
+ .foot .copy,.foot .legal{grid-column:auto;justify-content:flex-start}
+ summary{font-size:20px;padding-right:44px}details p{padding-right:0}
+}
+@media(max-width:600px){
+ :root{--h1:32px;--h2:32px;--h2b:32px;--h3:24px}
+ .hl .ln{white-space:normal}
+ .stg{margin-top:-96px}
+ .legal{padding-block:56px 80px}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body class="home">
+<a class="skip" href="#main">Прескочи на садржај</a>
+<header class="top" id="top"><div class="bar">
+<a class="logo" href="./" aria-label="IskraJoDesign">IskraJo<b>Design</b><sup>™</sup></a>
+<button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Отвори мени"><span></span><span></span></button>
+<div class="menu" id="menu"><nav aria-label="Главна навигација"><a href="#proekti">Пројекти</a><a href="#uslugi">Услуге</a><a href="#prasanja">Питања</a><a href="#za-mene">О мени</a></nav><div class="lang" role="group" aria-label="Језик"><a href="../" hreflang="mk" lang="mk">МК</a><a href="../en/" hreflang="en" lang="en">EN</a><a href="./" hreflang="sr" lang="sr" aria-current="true">SR</a></div><a class="cta" href="#kontakt">Затражите понуду</a></div>
+</div></header>
+<section class="stage" aria-label="Креирам веб-сајтове који граде поверење у вашем бизнису.">
+<img class="ph" src="../img/iskra-hero.webp" width="800" height="1071" alt="Искра, портрет у студију" fetchpriority="high">
+<div class="stg"><p class="kick">Дизајнер веба и дигиталних производа</p>
+<h1 class="hl" id="hl" aria-label="Креирам веб-сајтове који граде поверење у вашем бизнису."><span class="ln">Креирам веб-сајтове</span><span class="ln">који граде поверење</span><span class="ln">у вашем бизнису.</span></h1></div>
+<div class="bottom"><div class="intro"><p>Уз индивидуалан приступ за ваш озбиљан и препознатљив онлајн наступ.</p>
+<div class="acts"><a class="cta" href="#kontakt">Затражите понуду</a><a class="ghost" href="#proekti">Пројекти ↓</a></div>
+<p class="slots">У јануару 2027. отварам место за 2 нова пројекта.</p></div></div>
+</section><main id="main"><section class="sec" id="proekti" aria-labelledby="h-pr"><div class="in">
+<h2 id="h-pr">Изабрани пројекти</h2>
+<article class="feat"><a class="shot" href="https://iskrajodesign.github.io/meridian.medikal.mk/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="../img/p-phys.webp" width="1200" height="675" loading="lazy" alt=""></a>
+<div class="ft"><p class="meta">По наруџбини клијента, завршен пројекат · Веб дизајн</p><h3>Ординација за физикалну терапију</h3><div class="row"><b>Проблем:</b><p>Постојећи веб-сајт није био функционалан за пацијенте, са застарелим подацима и фотографијама.</p></div><div class="row"><b>Решење:</b><p>Потпун редизајн са јасним информацијама и брзим начином за контакт и заказивање консултација.</p></div><a class="more" href="https://iskrajodesign.github.io/meridian.medikal.mk/" target="_blank" rel="noopener">Цео сајт уживо →</a></div></article><article class="feat"><a class="shot" href="https://iskrajodesign.github.io/mk.k-9/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="../img/p-k9.webp" width="1200" height="675" loading="lazy" alt=""></a>
+<div class="ft"><p class="meta">По наруџбини клијента, завршен дизајн · Веб дизајн · UX</p><h3>K-9 Pet Care (Салон за негу љубимаца)</h3><div class="row"><b>Проблем:</b><p>Власници љубимаца тешко су налазили поуздане услуге, јасне пакете и онлајн заказивање (све је ишло преко позива и порука), док је салон губио време на ручно заказивање и понављање истих информација.</p></div><div class="row"><b>Решење:</b><p>Централизовао сам услуге, пакете и цене на једном месту, увео јасан процес заказивања и планирао простор за додатне услуге (дневни боравак/хотел, шетање, рођендани).</p></div><p class="out">Исход: Победнички дизајн на конкурсу.</p><a class="more" href="https://iskrajodesign.github.io/mk.k-9/" target="_blank" rel="noopener">Цео сајт уживо →</a></div></article><article class="feat"><a class="shot" href="https://iskrajodesign.github.io/artist.majastefanovska.mk/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="../img/p-art.webp" width="1200" height="675" loading="lazy" alt=""></a>
+<div class="ft"><p class="meta">Самостални пројекат · Веб дизајн</p><h3>Савремени уметник</h3><div class="row"><b>Проблем:</b><p>Дела савремене сликарке нису имала своје место на интернету где би се доживела као целина.</p></div><div class="row"><b>Решење:</b><p>Интерактивна дигитална галерија са чистим, ненаметљивим оквиром и мирним распоредом, без визуелног шума, која сву пажњу препушта текстури и боји дела.</p></div><a class="more" href="https://iskrajodesign.github.io/artist.majastefanovska.mk/" target="_blank" rel="noopener">Цео сајт уживо →</a></div></article>
+<h3 class="sub">Остали пројекти</h3>
+<div class="idxs"><article class="idx"><img src="../img/t-cv-arch.webp" width="560" height="350" loading="lazy" alt=""><div><p class="meta">По наруџбини клијента, у изради · Веб дизајн</p><h3>Архитектонски студио</h3></div><p class="d">Уникатна, модерна презентација која на прави начин прати њихово дугогодишње искуство и ставља пројекте у први план.</p><a class="more" href="https://iskrajodesign.github.io/bograd.struga/" target="_blank" rel="noopener">Цео сајт уживо →</a></article><article class="idx"><img src="../img/t-cv-beauty.webp" width="560" height="350" loading="lazy" alt=""><div><p class="meta">По наруџбини клијента, у доради · Веб дизајн</p><h3>Салон лепоте (The House of Beauty by KN)</h3></div><p class="d">Структурисање садржаја са јасним акцентом на њихову главну специјалност: премиум надоградњу косе.</p><a class="more" href="https://iskrajodesign.github.io/thehouseofbeauty.by.kn.2026/" target="_blank" rel="noopener">Цео сајт уживо →</a></article><article class="idx"><img src="../img/t-impegna-t-s.webp" width="560" height="350" loading="lazy" alt=""><div><p class="meta">Демо сајт, редизајн за потенцијалног клијента · Веб дизајн · редизајн</p><h3>КРОНО, овлашћени сервис и продаја ТОНЕРИX уређаја</h3></div><p class="d">систем за практично представљање компаније на тржишту, реорганизација секција са главним услугама и понудама, јасни кораци и процеси за брзе одговоре посетиоцима, оптимизација и лако доступна форма за комуникацију.</p><a class="more" href="https://iskrajodesign.github.io/Krono-demo/" target="_blank" rel="noopener">Цео сајт уживо →</a></article><article class="idx"><img src="../img/t-z-arch.webp" width="560" height="350" loading="lazy" alt=""><div><p class="meta">Измишљени бренд · Веб дизајн</p><h3>Edge, архитектонски студио</h3></div><p class="d">Концепт веб-сајта за архитектонски студио: велике слике и мирна навигација.</p><a class="more" href="https://iskrajodesign.github.io/edge/" target="_blank" rel="noopener">Цео сајт уживо →</a></article><article class="idx"><img src="../img/t-z-fit.webp" width="560" height="350" loading="lazy" alt=""><div><p class="meta">Мој концепт · Веб дизајн · UX</p><h3>FitTrack</h3></div><p class="d">Концепт платформе за фитнес тренере, анализиран по зонама: од првог екрана и поверења до цена и позива на акцију.</p><span></span></article><article class="idx"><img src="../img/t-yoga-t-s.webp" width="560" height="350" loading="lazy" alt=""><div><p class="meta">Демо сајт · Веб дизајн</p><h3>Јога студио (концепт-дизајн)</h3></div><p class="d">Прегледна веб-структура са чистим распоредом и лако доступним информацијама.</p><a class="more" href="https://iskrajodesign.github.io/jogastudio.mk/" target="_blank" rel="noopener">Цео сајт уживо →</a></article><article class="idx"><img src="../img/t-vet-t-s.webp" width="560" height="350" loading="lazy" alt=""><div><p class="meta">Демо сајт · Веб дизајн</p><h3>Ветеринарска амбуланта (концепт-дизајн)</h3></div><p class="d">Демо веб-сајт за ветеринарску амбуланту: хитни случајеви, прегледи и савети за љубимце.</p><a class="more" href="https://iskrajodesign.github.io/Vet-ambulanta-demo-sajt/" target="_blank" rel="noopener">Цео сајт уживо →</a></article><article class="idx"><img src="../img/t-tav-t-s.webp" width="560" height="350" loading="lazy" alt=""><div><p class="meta">Рад за клијента · Веб дизајн</p><h3>Таверна на мору</h3></div><p class="d">Веб-сајт за таверну са морском храном у Грчкој: мени, атмосфера и резервација.</p><a class="more" href="https://iskrajodesign.github.io/tavernastsardaki.gr/" target="_blank" rel="noopener">Цео сајт уживо →</a></article><article class="idx"><img src="../img/t-fish-t-s.webp" width="560" height="350" loading="lazy" alt=""><div><p class="meta">Концепт дизајн · Веб дизајн</p><h3>Рибљи ресторан</h3></div><p class="d">Таман и топао веб-сајт за рибљи ресторан у Скопљу.</p><a class="more" href="https://iskrajodesign.github.io/ribenrestoran.sidro.v2./" target="_blank" rel="noopener">Цео сајт уживо →</a></article><article class="idx"><img src="../img/t-kids-t-s.webp" width="560" height="350" loading="lazy" alt=""><div><p class="meta">Демо сајт · Веб дизајн</p><h3>Вртић (концепт-дизајн)</h3></div><p class="d">Весео, шарен веб-сајт за вртић, за родитеље који траже сигурност.</p><a class="more" href="https://iskrajodesign.github.io/lastovicak/" target="_blank" rel="noopener">Цео сајт уживо →</a></article><article class="idx"><img src="../img/t-bub1-s.webp" width="560" height="350" loading="lazy" alt=""><div><p class="meta">Измишљени бренд · Веб продавница · UI</p><h3>BubbleFun</h3></div><p class="d">Концепт онлајн продавнице здраве жвакаће гуме од здравих састојака: без шећера, аспартама и глутена, погодна за вегане.</p><a class="more" href="https://iskrajodesign.github.io/bubble-fun/" target="_blank" rel="noopener">Цео сајт уживо →</a></article><article class="idx"><img src="../img/t-logi.webp" width="560" height="350" loading="lazy" alt=""><div><p class="meta">Реалан пројекат · Веб дизајн</p><h3>Логистика и складиштење</h3></div><p class="d">Веб-сајт за компанију за логистику и складиштење: услуге, простор и контакт приказани су на једној страници.</p><a class="more" href="https://iskrajodesign.github.io/mobil-trade.dooel.mk/" target="_blank" rel="noopener">Цео сајт уживо →</a></article></div></div></section><section class="sec alt" id="proces" aria-labelledby="h-how"><div class="in two">
+<div><p class="eye">Како радим</p><h2 id="h-how">Од првог разговора до готовог сајта</h2></div>
+<ol class="steps"><li>Упознавање и договор</li><li>Предлог и понуда</li><li>Дизајн и корекције</li><li>Предавање и објава</li></ol></div></section><section class="sec" id="zosto" aria-labelledby="h-why"><div class="in">
+<p class="eye">Зашто ја</p><h2 id="h-why">Ваш бизнис заслужује више од обичног <span class="nw">веб-сајта</span>.</h2>
+<div class="whys"><div class="w"><div class="a"><span>Стандардни приступ:</span><p>Посетилац нагађа шта даље</p></div><div class="b"><span>Мој приступ:</span><p>Јасни кораци до контакта или заказивања.</p></div></div><div class="w"><div class="a"><span>Стандардни приступ:</span><p>Збуњујућа навигација</p></div><div class="b"><span>Мој приступ:</span><p>Чист и логичан редослед који се брзо разуме.</p></div></div><div class="w"><div class="a"><span>Стандардни приступ:</span><p>Сајт се учитава споро, па посетиоци одлазе.</p></div><div class="b"><span>Мој приступ:</span><p>Лагана структура која помаже сајту да се учитава без непотребног оптерећења.</p></div></div><div class="w"><div class="a"><span>Стандардни приступ:</span><p>Информације расуте по друштвеним мрежама</p></div><div class="b"><span>Мој приступ:</span><p>Све на једном месту: услуге, понуда, фотографије, локација и контакти, доступни 24/7.</p></div></div><div class="w"><div class="a"><span>Стандардни приступ:</span><p>Непотребно чекање данима</p></div><div class="b"><span>Мој приступ:</span><p>Благовремена и поуздана испорука у договореном року.</p></div></div><div class="w"><div class="a"><span>Стандардни приступ:</span><p>Сајт направљен само уз ВИ (Вештачка интелигенција)</p></div><div class="b"><span>Мој приступ:</span><p>ВИ је алатка. Креативност, стратегија, текстови, дизајн и коначне одлуке су моје.</p></div></div></div></div></section><section class="sec alt" id="uslugi" aria-labelledby="h-sv"><div class="in">
+<p class="eye">Услуге</p><h2 id="h-sv">Изаберите шта вам треба, па да попричамо шта даље</h2>
+<div class="svs"><article class="sv"><p class="meta">Једностраничан сајт</p><h3>Желим да ме људи пронађу</h3><p>Једна прегледна страница са најважнијим: чиме се бавите, где се налазите и како да вас контактирају.</p></article><article class="sv"><p class="meta">Вишестраничан сајт</p><h3>Имам више да покажем</h3><p>Комплетан сајт са услугама, детаљима о раду, галеријом, честим питањима и заказивањем термина ако вам треба.</p></article><article class="sv"><p class="meta">Консултација</p><h3>Не знам још...</h3><p>Нисте сигурни шта вам највише одговара? Изаберите ову опцију и заједно ћемо дефинисати најбоље решење.</p></article></div><p class="acts1"><a class="cta" href="#kontakt">Затражите понуду</a></p>
+<div class="offer"><div><p class="meta">Екстра пословна понуда</p><h3>Доведите новог клијента док радимо на вашем пројекту и добијате 20% попуста.</h3>
+<p>Препоручите клијента · Ако договоримо сарадњу</p></div><p class="big">−20%</p></div>
+</div></section><section class="sec light" id="iskustva" aria-labelledby="h-q"><div class="in">
+<p class="eye">Искуства</p><h2 id="h-q">Шта клијенти кажу</h2><figure class="q"><blockquote><p>„Леле другарице моја, знаш колико си ме изненадила, у сваком случају пријатно изненађење. Не знам како да ти се захвалим што си ставила све податке, много ми се свиђа и као идеја и као изведба, посебно четкица за претрагу. Хвала ти драга моја.“</p></blockquote><figcaption><b>Маја С.</b><span>савремена сликарка, Скопље</span></figcaption></figure><figure class="q"><blockquote><p>„Дизајн Искре нам се највише свидео и изабрали смо га за победника. Направила је два предлога, оба добра, а други смо изабрали као победнички. Свидео нам се добар спој професионалности и лаке разиграности прикладне за кућне љубимце, као и начин на који су решени резервације и навигација.“</p></blockquote><figcaption><b>Божидар Ч.</b><span>власник салона за псе K-9, Охрид</span></figcaption></figure><figure class="q"><blockquote><p>„Био сам веома пријатно изненађен када сам видео сајт и како је све заједно испало добро. Сада ће наша прича бити комплетна.“</p></blockquote><figcaption><b>Костас Т.</b><span>власник ресторана, Неа Скиони, Грчка</span></figcaption></figure></div></section><section class="sec" id="za-mene" aria-labelledby="h-ab"><div class="in ab">
+<img src="../img/iskra-about.webp" width="720" height="427" alt="Искра и Шарко">
+<div><p class="eye">О мени</p><h2 id="h-ab">Моје путовање у свет дизајна није почело пикселима. Почело је људима.</h2>
+<p class="lead">Више од 25 година искуства у психологији и активно учешће у пословној заједници дали су ми ширу перспективу о људима, њиховим потребама и пословним односима.</p>
+<p class="meta">Како размишљам када креирам за друге...</p><ul class="bel"><li>Иза сваког клика стоји човек.</li><li>Не почињем бојама, већ разумевањем људи.</li><li>Дизајн је разговор, а не монолог.</li></ul>
+<p class="lens">А када креирам за себе, гледам свет кроз објектив.</p></div></div></section><section class="sec alt" id="prasanja" aria-labelledby="h-fq"><div class="in two">
+<div><p class="eye">Питања</p><h2 id="h-fq">Изаберите питање на које желите одговор:</h2></div>
+<div class="faq"><details><summary>Колико је времена потребно за израду?</summary><p>Зависи од обима и сложености пројекта. После почетног разговора и дефинисања захтева, добићете процену времена потребног за израду.</p></details><details><summary>Зашто нема ценовника?</summary><p>Једностраничан и вишестраничан веб-сајт, као и различити садржаји и функционалности, захтевају различит обим посла. После разговора дефинишемо потребе и обим пројекта, а ви добијате фиксну цену која важи до његовог завршетка.</p></details><details><summary>Шта ако немам припремљене текстове и фотографије?</summary><p>Не брините. Помоћи ћу вам да утврдимо које су информације и фотографије потребне и како да их најбоље представимо на веб-сајту.</p></details><details><summary>Да ли могу да тражим измене током израде?</summary><p>Наравно. Током пројекта имаћете прилику да прегледате дизајн и затражите договорене корекције пре коначног објављивања.</p></details><details><summary>Да ли је веб-сајт моје власништво?</summary><p>Да. По завршетку и измирењу договорене суме, добијате договорене датотеке, материјале и приступе за свој веб-сајт.</p></details><details><summary>Шта ако ми треба помоћ након објављивања?</summary><p>Нисте препуштени сами себи. Могу да вам помогнем са додатним изменама, ажурирањима и надоградњама, према вашим потребама и договореним условима подршке.</p></details><details><summary>Имате још питања?</summary><p>Слободно се јавите или пишите, са задовољством ћу вам одговорити на све што вас занима. Опције за разговор и е-пошту вас чекају преко „Затражите понуду“. <a href="#kontakt">Ка контакту →</a></p></details></div></div></section><section class="sec" id="kontakt" aria-labelledby="h-ct"><div class="in two">
+<div><p class="eye">Контакт</p><h2 id="h-ct">Спремни да покажете свој бренд?</h2>
+<p class="lead">Да видимо да ли можемо да сарађујемо. Одговарам на македонском, енглеском, српском и словеначком језику.</p>
+<div class="cal"><h3>Телефонски разговор од 15 минута</h3><p>Изаберите термин и оставите свој број телефона, а ја ћу вас позвати. Бесплатно и без обавезе.</p>
+<a class="ghost" href="https://calendly.com/iskrajodesign/30min" target="_blank" rel="noopener">Изаберите термин ↗</a></div></div>
+<form id="brief" novalidate data-msg='{&quot;name&quot;: &quot;Унесите своје име.&quot;, &quot;mail&quot;: &quot;Унесите исправну е-маил адресу.&quot;, &quot;busy&quot;: &quot;Шаље се...&quot;, &quot;ok&quot;: &quot;Хвала вам, порука је послата. Јавићу вам се ускоро.&quot;, &quot;fail&quot;: &quot;Није успело.&quot;, &quot;fallback&quot;: &quot;Пошаљите је преко своје е-поште&quot;}'>
+<h3>Е-пошта са вашим основним подацима</h3>
+<label>Име и презиме *<input name="Име" autocomplete="name" required></label>
+<label>Е-маил адреса *<input name="Е-маил" type="email" autocomplete="email" required></label>
+<label>Телефон<input name="Телефон" type="tel" autocomplete="tel"></label>
+<label>Назив фирме или вашег бренда<input name="Бренд"></label>
+<label>Постојећи веб-сајт<input name="Постоечки веб-сајт" placeholder="www.primer.mk"></label>
+<label>Шта вам треба:<select name="Што ми треба"><option value=""></option><option value="Едностраничен сајт">Једностраничан сајт</option><option value="Повеќестраничен сајт">Вишестраничан сајт</option><option value="Консултација">Консултација</option></select></label>
+<label>Напомена (по жељи)<textarea name="Белешка" rows="4"></textarea></label>
+<p class="fine">Како користим ваше податке, прочитајте у <a href="privatnost/">Политици приватности</a></p>
+<p class="ok" id="ok" role="status" aria-live="polite"></p><button class="cta" type="submit">Пошаљите ↗</button>
+</form></div></section></main>
+<footer class="foot"><div class="in">
+<div class="fc"><a class="logo" href="./">IskraJo<b>Design</b><sup>™</sup></a><p>Дизајнер веба и дигиталних производа за бизнисе који желе да буду изабрани.</p></div>
+<div><p class="meta">Навигација</p><a href="#proekti">Пројекти</a><a href="#uslugi">Услуге</a><a href="#prasanja">Питања</a><a href="#za-mene">О мени</a></div>
+<div><p class="meta">Контакт</p><a href="mailto:iskrajodesign@gmail.com">iskrajodesign@gmail.com</a><span>Скопље</span><a href="https://www.linkedin.com/in/iskrajodesign/" target="_blank" rel="noopener">LinkedIn</a></div>
+<p class="copy">© 2026 IskraJoDesign™. Сва права задржана.</p><p class="legal"><a href="privatnost/">Приватност</a><a href="uslovi/">Услови</a></p>
+</div></footer>
+<script>(function(){
+var top=document.getElementById('top'),bg=top&&top.querySelector('.burger');
+if(bg){bg.addEventListener('click',function(){var o=top.classList.toggle('open');bg.setAttribute('aria-expanded',o);});
+top.querySelectorAll('.menu a').forEach(function(a){a.addEventListener('click',function(){top.classList.remove('open');bg.setAttribute('aria-expanded','false');});});}
+/* форма */
+var f=document.getElementById('brief');
+if(f){var M=JSON.parse(f.getAttribute('data-msg')),ok=document.getElementById('ok'),MAIL='iskrajodesign@gmail.com';
+f.addEventListener('submit',function(ev){ev.preventDefault();
+var nm=f.querySelector('[name="Име"]'),em=f.querySelector('[name="Е-маил"]');
+if(!nm.value.trim()){ok.textContent=M.name;nm.focus();return;}
+if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em.value.trim())){ok.textContent=M.mail;em.focus();return;}
+var data={_subject:'Бриф за веб-сајт · IskraJoDesign',_captcha:'false',_template:'box',_replyto:em.value.trim()};
+f.querySelectorAll('input[name],select[name],textarea[name]').forEach(function(i){data[i.name]=i.value.trim();});
+var lines=Object.keys(data).filter(function(k){return k[0]!=='_'&&data[k]}).map(function(k){return k+': '+data[k]});
+var sb=f.querySelector('[type=submit]');if(f.getAttribute('aria-busy')==='true')return;f.setAttribute('aria-busy','true');sb.disabled=true;ok.textContent=M.busy;
+function done(){f.removeAttribute('aria-busy');sb.disabled=false;}
+fetch('https://formsubmit.co/ajax/'+MAIL,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
+.then(function(r){return r.json().catch(function(){return{}}).then(function(j){if(!r.ok||j.success==='false')throw 0;});})
+.then(function(){done();ok.textContent=M.ok;f.reset();})
+.catch(function(){done();ok.innerHTML=M.fail+' <a href="mailto:'+MAIL+'?subject='+encodeURIComponent('Бриф за веб-сајт')+'&body='+encodeURIComponent(lines.join('\n'))+'">'+M.fallback+'</a>.';});});}
+/* наслов: букви расфрлани, вител, редење */
+var h=document.getElementById('hl');if(!h)return;
+var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+h.querySelectorAll('.ln').forEach(function(ln){var ws=ln.textContent.split(' ');ln.textContent='';ws.forEach(function(w,i){var wd=document.createElement('span');wd.className='wd';wd.setAttribute('aria-hidden','true');for(var c of w){var l=document.createElement('span');l.className='l';l.textContent=c;wd.appendChild(l)}ln.appendChild(wd);if(i<ws.length-1)ln.appendChild(document.createTextNode(' '))})});
+if(rm)return;
+function swirl(){
+var ls=[].slice.call(h.querySelectorAll('.l')),st=document.querySelector('.stage').getBoundingClientRect(),W=st.width,H=st.height,cx=W*.55,cy=H*.5;
+var it=ls.map(function(el){el.style.transform='none';var r=el.getBoundingClientRect(),a=Math.random()*6.2832,rad=(.45+Math.random()*.6)*Math.max(W,H)*.6;
+return{el:el,fx:r.left-st.left+r.width/2,fy:r.top-st.top+r.height/2,px:cx+Math.cos(a)*rad,py:cy+Math.sin(a)*rad*.7,rot:(Math.random()-.5)*720,d:Math.random()*700}});
+ls.forEach(function(l){l.style.opacity=0});
+var D=2600,t0=performance.now();
+function tick(now){var done=true;
+for(var i=0;i<it.length;i++){var o=it[i],t=Math.min(1,Math.max(0,(now-t0-o.d)/D));if(t<1)done=false;
+var e=1-Math.pow(1-t,3),k=1-e,sp=k*5.2,vx=k*(o.px-cx)+e*(o.fx-cx),vy=k*(o.py-cy)+e*(o.fy-cy),c=Math.cos(sp),s=Math.sin(sp);
+var x=cx+vx*c-vy*s,y=cy+vx*s+vy*c;o.el.style.opacity=Math.min(1,t*5);
+o.el.style.transform=t>=1?'none':'translate('+(x-o.fx).toFixed(1)+'px,'+(y-o.fy).toFixed(1)+'px) rotate('+(o.rot*k).toFixed(1)+'deg)';}
+if(!done)requestAnimationFrame(tick);}
+requestAnimationFrame(tick);}
+(document.fonts?document.fonts.ready:Promise.resolve()).then(function(){requestAnimationFrame(swirl)});
+})();
+</script>
+</body>
+</html>
